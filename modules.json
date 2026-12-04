@@ -598,7 +598,8 @@
         "vurguText": "var(--mx-site-text, #111318)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-text, #111318)",
-        "color": "var(--mx-site-bg, #ffffff)"
+        "color": "var(--mx-site-bg, #ffffff)",
+        "logoimg": ""
       },
       "data": [],
       "id": "iu6hrr",
@@ -1382,7 +1383,9 @@
           "tr": "Özellik listesi",
           "en": "Feature list",
           "ar": "قائمة الميزات"
-        }
+        },
+        "stil": "yuzen",
+        "numara": true
       },
       "data": [
         {
@@ -1944,7 +1947,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Yayın akışına uygun reklam paketi için talep gönderin.",
+          "en": "Send a request for an advertising package that fits the schedule.",
+          "ar": "أرسل طلبًا لباقة إعلانية تناسب جدول البث."
+        },
         "btn1Url": "reklam",
         "btn2Url": "kunye",
         "number": "903420000000",
@@ -2163,7 +2170,7 @@
       "local": "body",
       "desing": {
         "img": "radyo-mikrofon.webp",
-        "bgcolor": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "yuzen-gorsel",
         "name": {
           "tr": "Gece Frekansı",
@@ -3218,7 +3225,7 @@
       "name": "Sayfa Koyu Bant — eğik kesimli koyu başlık bandı ve hap menü",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "yatay-kart",
         "height": "200",
         "opacity": "0.5",
@@ -3615,7 +3622,7 @@
     {
       "name": "İletişim Koyu Panel — büyük başlık + çizgili kanal satırları",
       "desing": {
-        "color": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "kartli",
         "name": {
           "tr": "Resmî bilgiler",
